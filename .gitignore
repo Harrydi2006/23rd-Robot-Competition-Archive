@@ -1,0 +1,48 @@
+# 忽略压缩包
+*.rar
+*.zip
+*.7z
+
+# 忽略虚拟环境
+venv/
+**/venv/
+
+# 忽略IDE配置
+.idea/
+**/.idea/
+
+# 忽略缓存
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# 忽略AI及前端代码文件夹中不需要的内容
+# 仅保留: YOLOv5云端API部署, animals, best.pt
+高中组—21组—AI及前端代码/yolov5/yolov5/.github/
+高中组—21组—AI及前端代码/yolov5/yolov5/classify/
+高中组—21组—AI及前端代码/yolov5/yolov5/data/
+高中组—21组—AI及前端代码/yolov5/yolov5/models/
+高中组—21组—AI及前端代码/yolov5/yolov5/runs/
+高中组—21组—AI及前端代码/yolov5/yolov5/segment/
+高中组—21组—AI及前端代码/yolov5/yolov5/utils/
+高中组—21组—AI及前端代码/yolov5/yolov5/benchmarks.py
+高中组—21组—AI及前端代码/yolov5/yolov5/CITATION.cff
+高中组—21组—AI及前端代码/yolov5/yolov5/CONTRIBUTING.md
+高中组—21组—AI及前端代码/yolov5/yolov5/detect.py
+高中组—21组—AI及前端代码/yolov5/yolov5/export.py
+高中组—21组—AI及前端代码/yolov5/yolov5/hubconf.py
+高中组—21组—AI及前端代码/yolov5/yolov5/LICENSE
+高中组—21组—AI及前端代码/yolov5/yolov5/out.txt
+高中组—21组—AI及前端代码/yolov5/yolov5/README.md
+高中组—21组—AI及前端代码/yolov5/yolov5/README.zh-CN.md
+高中组—21组—AI及前端代码/yolov5/yolov5/requirements.txt
+高中组—21组—AI及前端代码/yolov5/yolov5/setup.cfg
+高中组—21组—AI及前端代码/yolov5/yolov5/train.py
+高中组—21组—AI及前端代码/yolov5/yolov5/transmit.py
+高中组—21组—AI及前端代码/yolov5/yolov5/tutorial.ipynb
+高中组—21组—AI及前端代码/yolov5/yolov5/val.py
+高中组—21组—AI及前端代码/yolov5/yolov5/yolov5s.pt
+高中组—21组—AI及前端代码/yolov5/yolov5/.dockerignore
+高中组—21组—AI及前端代码/yolov5/yolov5/.gitattributes
+高中组—21组—AI及前端代码/yolov5/yolov5/.gitignore
+高中组—21组—AI及前端代码/yolov5/yolov5/.pre-commit-config.yaml

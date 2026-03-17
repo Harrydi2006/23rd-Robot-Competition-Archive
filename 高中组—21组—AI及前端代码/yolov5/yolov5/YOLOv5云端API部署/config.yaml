@@ -1,0 +1,14 @@
+HOST: 0.0.0.0
+PORT: 8090
+
+FOLDER: ['caches', 'results','results_json']
+CACHE_FOLDER: caches
+RESULTS_FOLDER: results
+ALLOWED_EXTENSIONS: ['png', 'jpg', 'jpeg']
+
+MYDEVICE: '0'
+IMG_SIZE: 640
+THRESHOLD: 0.5
+DIR_PATH: Serving_model/commodity/
+
+
